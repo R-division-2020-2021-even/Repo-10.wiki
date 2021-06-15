@@ -4,3 +4,4 @@
 |2|Gathering Pertinent Information|
 |3|Problem Definition|
 |4|Concept Generation|
+|5|Concept Selection|
