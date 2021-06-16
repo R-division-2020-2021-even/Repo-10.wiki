@@ -5,3 +5,4 @@
 |3|Problem Definition|
 |4|Concept Generation|
 |5|Concept Selection|
+|6|Product Architecture|
