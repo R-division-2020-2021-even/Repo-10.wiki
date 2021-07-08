@@ -13,4 +13,4 @@
 |6|Product Architecture|
 |7|Virtual implementation of 3D model|
 |8|Flow chart|
-|9|Bill Of Materials|
+|9|Bill Of Materials, Circuit Design and Motor sizing Battery sizing|
