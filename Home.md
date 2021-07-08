@@ -11,3 +11,6 @@
 |4|Concept Generation|
 |5|Concept Selection|
 |6|Product Architecture|
+|7|Virtual implementation of 3D model|
+|8|Flow chart|
+|9|Bill Of Materials|
