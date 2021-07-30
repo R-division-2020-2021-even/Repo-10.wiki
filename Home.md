@@ -5,12 +5,14 @@
 
 |Sl.no|Topic Name|
 |-----|----------|
-|1|Introduction|
-|2|Gathering Pertinent Information|
-|3|Problem Definition|
-|4|Concept Generation|
-|5|Concept Selection|
-|6|Product Architecture|
-|7|Virtual implementation of 3D model|
-|8|Flow chart|
-|9|Bill Of Materials, Circuit Design and Motor sizing Battery sizing|
+|0|Gathering Pertinent Information|
+|1|Problem Definition|
+|2|Concept Generation and Product Architecture|
+|3|Concept Evaluation and Selected Concept|
+|4|Virtual implementation|
+|a|Image of 3D modelling of each subsystem and assembly of entire system|
+|b|Circuit diagram of each subsystem and entire system|
+|c|Flowchart of each subsystem and entire system|
+|d|BOM(Bill of material) of each subsystem and entire system|
+|e|Motor sizing and battery sizing of the system|
+|f|Attachments of all the 3D part model(.ipt files) and assembly(.iam files).|
