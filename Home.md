@@ -9,11 +9,4 @@
 |4|Shreyas Mahaveer Dupadal|01fe20bee093(1824)|
 |5|Spoorti Sanjeev Wali|01fe20bee090(1821)|
 
-# INDEX
-|Sl.no|Topic Name|
-|-----|----------|
-|0|Gathering Pertinent Information|
-|1|Problem Definition|
-|2|Concept Generation and Product Architecture|
-|3|Concept Evaluation and Selected Concept|
-|4|Virtual implementation|
+
